@@ -1,6 +1,6 @@
 # Central de artes
 
-Clique no botão **Baixar tudo (ZIP)** de cada post para baixar todas as imagens (e a legenda) de uma vez. Para baixar uma imagem só, clique nela e salve (botão direito, ou segure o dedo no celular). Não precisa de login.
+Clique em **Baixar tudo (ZIP)** em cada post para baixar todas as imagens (e a legenda) de uma vez. Para uma imagem só, clique nela e salve (botão direito, ou segure o dedo no celular). Não precisa de login.
 
 ---
 
@@ -12,7 +12,19 @@ Clique no botão **Baixar tudo (ZIP)** de cada post para baixar todas as imagens
 
 <details><summary><b>Legenda (PT-BR)</b>, clique para abrir e copiar</summary>
 
+```
+🏆 É CAMPEÃO! A MAQUINA ESPORTS levantou o título da Division Pro – FC 27! 🐻‍🔥
 
+Começou a liga oscilando, deu a volta por cima, fechou em 4º lugar e, no mata-mata, não tomou nenhum gol. Passou pelo The Bronx nos pênaltis, atropelou o Ressaca por 6×0 no agregado e venceu o MDB na final por 1×0.
+
+Dá uma olhada na trajetória completa e no dossiê do time aqui no carrossel 👉 e deixa o seu parabéns pro Máquina nos comentários! 👏
+
+"Combati o bom combate, acabei a carreira, guardei a fé." (2 Timóteo 4:7)
+
+🔗 globalproesports.com/scheduled/21
+
+#DivisionPro #FC27 #GlobalProEsports #MaquinaEsports #EAFC #ProClubs
+```
 </details>
 
 ---
