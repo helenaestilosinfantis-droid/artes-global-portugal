@@ -45,3 +45,32 @@ Dá uma olhada na trajetória completa e no dossiê do time aqui no carrossel �
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_SC.zip)**
 
 <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_1.png"><img src="../img/SC_1.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_2.png"><img src="../img/SC_2.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_3.png"><img src="../img/SC_3.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_4.png"><img src="../img/SC_4.png" width="110"></a>
+
+## 🇵🇹 Portugal · Dossiê do campeonato (Torneio Global Portugal)
+
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Carrossel_dossie_campeonato.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Legenda_dossie_campeonato.txt)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_01.png"><img src="portugal/Dossie_campeonato/Dossie_01.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_02.png"><img src="portugal/Dossie_campeonato/Dossie_02.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_03.png"><img src="portugal/Dossie_campeonato/Dossie_03.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_04.png"><img src="portugal/Dossie_campeonato/Dossie_04.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_05.png"><img src="portugal/Dossie_campeonato/Dossie_05.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_06.png"><img src="portugal/Dossie_campeonato/Dossie_06.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_07.png"><img src="portugal/Dossie_campeonato/Dossie_07.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_08.png"><img src="portugal/Dossie_campeonato/Dossie_08.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_09.png"><img src="portugal/Dossie_campeonato/Dossie_09.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_10.png"><img src="portugal/Dossie_campeonato/Dossie_10.png" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_campeonato/Dossie_11.png"><img src="portugal/Dossie_campeonato/Dossie_11.png" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+📂 DOSSIÊ DO CAMPEONATO | Torneio Global Portugal
+
+Da largada à taça: 16 equipas, 4 grupos, 32 jogos e 72 golos até ao GD Chaves NL levantar o troféu! 🏆
+
+Arrasta e revive tudo: as tabelas dos grupos, o mata-mata, a final por 5×4 frente ao Lamego eSports, os dois caminhos até à decisão, o MVP xRafa_8 e o pódio final. 👉
+
+Qual foi o momento que mais te marcou? Diz-nos nos comentários! 👇
+
+*Estatísticas individuais só dos jogos com relatório EA registado no site.
+
+"Combati o bom combate, terminei a corrida, guardei a fé." (2 Timóteo 4:7)
+
+🔗 globalproesports.com
+
+#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+---
