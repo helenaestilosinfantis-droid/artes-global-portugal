@@ -85,16 +85,17 @@ Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem mú
 
 Segundo os dados de perfis portugueses, o Instagram rende mais entre as 20h e as 23h, e ao fim de semana às 14h.
 
-| Dia | Manhã/tarde | Fim de tarde | Noite |
-| --- | --- | --- | --- |
-| Qua 16/12 | 12:00 · Mata-mata: zebras e coroação | 17:00 · Reels teaser Dossiê das equipas | 20:30 · 01 Lusonix Esports |
-| Qui 17/12 | 12:00 · 02 Tarolas Esports | | 20:30 · 03 Vitoria eSports |
-| Sex 18/12 | 12:00 · 04 Valedouro SC | | 20:30 · 05 Crazy Dogss |
-| Sáb 19/12 | 14:00 · 06 Lusonix NG | | 20:30 · 07 Canelas 2010 |
-| Dom 20/12 | 14:00 · 08 Nova Elite FC | | 20:30 · 09 Tropa do 45 |
-| Seg 21/12 | 12:00 · 10 Os Nego Joga | | 20:30 · 11 Viseu eSports |
-| Ter 22/12 | 12:00 · 12 Carnide eSports | | 20:30 · 13 BC Boys Esports |
-| Qua 23/12 | 12:00 · 14 Dinastia Esp | | 20:30 · Reels: a 2.ª edição está a chegar |
+| Dia | Manhã/tarde | Noite |
+| --- | --- | --- |
+| Qui 17/12 | 12:00 · Reels de apresentação · Dossiê das equipas | 20:30 · 01 Lusonix Esports |
+| Sex 18/12 | 12:00 · 02 Tarolas Esports | 20:30 · 03 Vitoria eSports |
+| Sáb 19/12 | 14:00 · 04 Valedouro SC | 20:30 · 05 Crazy Dogss |
+| Dom 20/12 | 14:00 · 06 Lusonix NG | 20:30 · 07 Canelas 2010 |
+| Seg 21/12 | 12:00 · 08 Nova Elite FC | 20:30 · 09 Tropa do 45 |
+| Ter 22/12 | 12:00 · 10 Os Nego Joga | 20:30 · 11 Viseu eSports |
+| Qua 23/12 | 12:00 · 12 Carnide eSports | 20:30 · 13 BC Boys Esports |
+| Qui 24/12 | 12:00 · 14 Dinastia Esp | |
+| Sáb 26/12 | 14:00 · Reels: a 2.ª edição está a chegar | |
 
 Cada post leva também um Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
@@ -104,7 +105,7 @@ Publicar à mesma hora do post correspondente. Clica na imagem para baixar o MP4
 
 <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Zebras_coroacao.mp4"><img src="portugal/Stories_dossie_equipas/Story_Zebras_coroacao_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Lusonix_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tarolas_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Tarolas_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Vitoria_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Vitoria_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Valedouro_SC.mp4"><img src="portugal/Stories_dossie_equipas/Story_Valedouro_SC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Crazy_Dogss.mp4"><img src="portugal/Stories_dossie_equipas/Story_Crazy_Dogss_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_NG.mp4"><img src="portugal/Stories_dossie_equipas/Story_Lusonix_NG_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Canelas_2010.mp4"><img src="portugal/Stories_dossie_equipas/Story_Canelas_2010_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Nova_Elite_FC.mp4"><img src="portugal/Stories_dossie_equipas/Story_Nova_Elite_FC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tropa_do_45.mp4"><img src="portugal/Stories_dossie_equipas/Story_Tropa_do_45_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Os_Nego_Joga.mp4"><img src="portugal/Stories_dossie_equipas/Story_Os_Nego_Joga_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Viseu_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Viseu_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Carnide_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Carnide_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_BC_Boys_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_BC_Boys_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Dinastia_Esp.mp4"><img src="portugal/Stories_dossie_equipas/Story_Dinastia_Esp_capa.jpg" width="120"></a>
 
-### Mata-mata: zebras e coroação
+### Mata-mata: zebras e coroação · NÃO PUBLICAR (repete o que o dossiê do campeonato já mostrou)
 
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Legenda_Zebras_coroacao.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
 
@@ -192,9 +193,9 @@ Marca a tua equipa nos comentários! 👇
 ```
 📂 DOSSIÊ DAS EQUIPAS | Lusonix Esports
 
-Entrou como 12.º cabeça de chave e saiu com o bronze. 🥉
+Entrou como 12.º cabeça de série e saiu com o bronze. 🥉
 
-Venceu o Grupo D no saldo de golos, eliminou o 2.º cabeça de chave nos quartos e fechou o torneio com um 1×0 ao Tarolas Esports. Bronze no Torneio Global Portugal. 🥉
+Venceu o Grupo D no saldo de golos, eliminou o 2.º cabeça de série nos quartos e fechou o torneio com um 1×0 ao Tarolas Esports. Bronze no Torneio Global Portugal. 🥉
 
 Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
 
@@ -275,7 +276,7 @@ Jogas no Vitoria eSports ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 📂 DOSSIÊ DAS EQUIPAS | Valedouro SC
 
-Caiu na estreia, levantou-se e entrou nos quartos como 2.º cabeça de chave. 💪
+Caiu na estreia, levantou-se e entrou nos quartos como 2.º cabeça de série. 💪
 
 Depois do 1×3 com o Tarolas Esports, venceu Os Nego Joga e o Dinastia Esp e garantiu o 2.º lugar do Grupo B. Chegou aos quartos de final do Torneio Global Portugal.
 
