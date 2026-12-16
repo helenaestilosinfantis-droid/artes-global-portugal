@@ -81,6 +81,26 @@ Qual foi o momento que mais te marcou? Diz-nos nos comentários! 👇
 
 Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem música)**, 2) e 3) artes. No Instagram, publicar como carrossel com o vídeo primeiro. A música junta-se no Instagram.
 
+### Calendário proposto (hora de Portugal) · publicar pelo Meta Business Suite
+
+| Dia | 12:00 | 15:00 | 17:00 / 18:00 | 20:00 |
+| --- | --- | --- | --- | --- |
+| Qua 16/12 | Mata-mata: zebras e coroação | Reels teaser · Dossiê das equipas | 17:00 · 01 Lusonix Esports | 02 Tarolas Esports |
+| Qui 17/12 | 03 Vitoria eSports | | 18:00 · 04 Valedouro SC | |
+| Sex 18/12 | 05 Crazy Dogss | | 18:00 · 06 Lusonix NG | |
+| Sáb 19/12 | 07 Canelas 2010 | | 18:00 · 08 Nova Elite FC | |
+| Dom 20/12 | 09 Tropa do 45 | | 18:00 · 10 Os Nego Joga | |
+| Seg 21/12 | 11 Viseu eSports | | 18:00 · 12 Carnide eSports | |
+| Ter 22/12 | 13 BC Boys Esports | | 18:00 · 14 Dinastia Esp | |
+
+Cada post leva também um Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
+
+### Stories em vídeo "Novo no feed" (um por post, 8 s, sem música)
+
+Publicar à mesma hora do post correspondente. Clica na imagem para baixar o MP4.
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Zebras_coroacao.mp4"><img src="portugal/Stories_dossie_equipas/Story_Zebras_coroacao_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Lusonix_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tarolas_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Tarolas_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Vitoria_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Vitoria_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Valedouro_SC.mp4"><img src="portugal/Stories_dossie_equipas/Story_Valedouro_SC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Crazy_Dogss.mp4"><img src="portugal/Stories_dossie_equipas/Story_Crazy_Dogss_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_NG.mp4"><img src="portugal/Stories_dossie_equipas/Story_Lusonix_NG_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Canelas_2010.mp4"><img src="portugal/Stories_dossie_equipas/Story_Canelas_2010_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Nova_Elite_FC.mp4"><img src="portugal/Stories_dossie_equipas/Story_Nova_Elite_FC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tropa_do_45.mp4"><img src="portugal/Stories_dossie_equipas/Story_Tropa_do_45_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Os_Nego_Joga.mp4"><img src="portugal/Stories_dossie_equipas/Story_Os_Nego_Joga_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Viseu_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Viseu_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Carnide_eSports.mp4"><img src="portugal/Stories_dossie_equipas/Story_Carnide_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_BC_Boys_Esports.mp4"><img src="portugal/Stories_dossie_equipas/Story_BC_Boys_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Dinastia_Esp.mp4"><img src="portugal/Stories_dossie_equipas/Story_Dinastia_Esp_capa.jpg" width="120"></a>
+
 ### Mata-mata: zebras e coroação
 
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Legenda_Zebras_coroacao.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
