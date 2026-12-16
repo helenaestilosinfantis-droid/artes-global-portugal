@@ -4,60 +4,40 @@ Artes, vídeos e legendas da **@globalproportugal**. Cada post tem um **ZIP** pa
 
 Os vídeos são entregues sem música: a música junta-se no Instagram na hora de publicar.
 
+> ✅ **Verificado no Instagram a 16/12:** o que está em **Arquivo** já foi publicado. Tudo o que está acima do Arquivo ainda **não** foi publicado.
+
 ## 🇵🇹 Portugal · Formato novo: vídeo animado + carrossel
 
 Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem música)**, 2) e 3) artes. No Instagram, publicar como carrossel com o vídeo primeiro. A música junta-se no Instagram.
 
 ### Calendário proposto (hora de Portugal) · publicar pelo Meta Business Suite
 
-Segundo os dados de perfis portugueses, o Instagram rende mais entre as 20h e as 23h, e ao fim de semana às 14h.
+Um dossiê por dia, como diz o Reels. O Instagram em Portugal rende mais entre as 20h e as 23h, e ao fim de semana às 14h.
 
-| Dia | Manhã/tarde | Noite |
+| Dia | Hora | Post |
 | --- | --- | --- |
-| Qui 17/12 | 12:00 · Reels de apresentação · Dossiê das equipas | 20:30 · 01 Lusonix Esports |
-| Sex 18/12 | 12:00 · 02 Tarolas Esports | 20:30 · 03 Vitoria eSports |
-| Sáb 19/12 | 14:00 · 04 Valedouro SC | 20:30 · 05 Crazy Dogss |
-| Dom 20/12 | 14:00 · 06 Lusonix NG | 20:30 · 07 Canelas 2010 |
-| Seg 21/12 | 12:00 · 08 Nova Elite FC | 20:30 · 09 Tropa do 45 |
-| Ter 22/12 | 12:00 · 10 Os Nego Joga | 20:30 · 11 Viseu eSports |
-| Qua 23/12 | 12:00 · 12 Carnide eSports | 20:30 · 13 BC Boys Esports |
-| Qui 24/12 | 12:00 · 14 Dinastia Esp | |
-| Sáb 26/12 | 14:00 · Reels: a 2.ª edição está a chegar | |
+| Qui 17/12 | 12:00 | Reels · Dossiê das equipas (16 equipas) |
+| Qui 17/12 | 20:30 | 01 Lusonix Esports |
+| Sex 18/12 | 20:30 | 02 Tarolas Esports |
+| Sáb 19/12 | 14:00 | 03 Vitoria eSports |
+| Dom 20/12 | 14:00 | 04 Valedouro SC |
+| Seg 21/12 | 20:30 | 05 Crazy Dogss |
+| Ter 22/12 | 20:30 | 06 Lusonix NG |
+| Qua 23/12 | 20:30 | 07 Canelas 2010 |
+| Sáb 26/12 | 14:00 | 08 Nova Elite FC |
+| Dom 27/12 | 14:00 | 09 Viseu eSports |
+| Seg 28/12 | 20:30 | 10 Carnide eSports |
+| Ter 29/12 | 20:30 | Reels · A 2.ª edição está a chegar |
 
-Cada post leva também um Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
+24 e 25/12: pausa de Natal. Cada dossiê leva também o seu Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
 ### Stories em vídeo "Novo no feed" (um por post, 8 s, sem música)
 
 Publicar à mesma hora do post correspondente. Clica na imagem para baixar o MP4.
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Zebras_coroacao.mp4"><img src="Stories_dossie_equipas/Story_Zebras_coroacao_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_Esports.mp4"><img src="Stories_dossie_equipas/Story_Lusonix_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tarolas_Esports.mp4"><img src="Stories_dossie_equipas/Story_Tarolas_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Vitoria_eSports.mp4"><img src="Stories_dossie_equipas/Story_Vitoria_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Valedouro_SC.mp4"><img src="Stories_dossie_equipas/Story_Valedouro_SC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Crazy_Dogss.mp4"><img src="Stories_dossie_equipas/Story_Crazy_Dogss_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_NG.mp4"><img src="Stories_dossie_equipas/Story_Lusonix_NG_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Canelas_2010.mp4"><img src="Stories_dossie_equipas/Story_Canelas_2010_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Nova_Elite_FC.mp4"><img src="Stories_dossie_equipas/Story_Nova_Elite_FC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tropa_do_45.mp4"><img src="Stories_dossie_equipas/Story_Tropa_do_45_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Os_Nego_Joga.mp4"><img src="Stories_dossie_equipas/Story_Os_Nego_Joga_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Viseu_eSports.mp4"><img src="Stories_dossie_equipas/Story_Viseu_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Carnide_eSports.mp4"><img src="Stories_dossie_equipas/Story_Carnide_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_BC_Boys_Esports.mp4"><img src="Stories_dossie_equipas/Story_BC_Boys_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Dinastia_Esp.mp4"><img src="Stories_dossie_equipas/Story_Dinastia_Esp_capa.jpg" width="120"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_Esports.mp4"><img src="Stories_dossie_equipas/Story_Lusonix_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Tarolas_Esports.mp4"><img src="Stories_dossie_equipas/Story_Tarolas_Esports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Vitoria_eSports.mp4"><img src="Stories_dossie_equipas/Story_Vitoria_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Valedouro_SC.mp4"><img src="Stories_dossie_equipas/Story_Valedouro_SC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Crazy_Dogss.mp4"><img src="Stories_dossie_equipas/Story_Crazy_Dogss_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Lusonix_NG.mp4"><img src="Stories_dossie_equipas/Story_Lusonix_NG_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Canelas_2010.mp4"><img src="Stories_dossie_equipas/Story_Canelas_2010_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Nova_Elite_FC.mp4"><img src="Stories_dossie_equipas/Story_Nova_Elite_FC_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Viseu_eSports.mp4"><img src="Stories_dossie_equipas/Story_Viseu_eSports_capa.jpg" width="120"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_equipas/Story_Carnide_eSports.mp4"><img src="Stories_dossie_equipas/Story_Carnide_eSports_capa.jpg" width="120"></a>
 
-### Mata-mata: zebras e coroação · NÃO PUBLICAR (repete o que o dossiê do campeonato já mostrou)
-
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Legenda_Zebras_coroacao.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
-
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_1_video.mp4"><img src="Zebras_coroacao/Zebras_coroacao_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_2.jpg"><img src="Zebras_coroacao/Zebras_coroacao_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_3.jpg"><img src="Zebras_coroacao/Zebras_coroacao_3.jpg" width="190"></a>
-
-<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
-
-```
-🦓 ZEBRAS E COROAÇÃO | Torneio Global Portugal
-
-Nas quartas, o Lamego eSports (14.º cabeça de chave) derrubou o 8.º e o Lusonix Esports (12.º) eliminou o 2.º, o Valedouro. E o GD Chaves NL? Goleou o Lusonix NG por 6×1, com 3 golos do xRafa_8! 🔥
-
-No fim, o pódio: 🥇 GD Chaves NL · 🥈 Lamego eSports · 🥉 Lusonix Esports · 4.º Tarolas Esports.
-
-Parabéns a todos os que fizeram desta edição uma história para recordar! 👏🏆
-
-"Combati o bom combate, terminei a corrida, guardei a fé." (2 Timóteo 4:7)
-
-🔗 globalproesports.com
-
-#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
-```
-</details>
-
-### Reels · Dossiê das equipas (teaser vertical, 21 s, sem música)
+### Reels · Dossiê das equipas (vertical, 23 s, as 16 equipas, sem música)
 
 **[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Dossie_das_equipas.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Dossie_das_equipas.txt)
 
@@ -68,13 +48,11 @@ Parabéns a todos os que fizeram desta edição uma história para recordar! �
 ```
 📂 DOSSIÊ DAS EQUIPAS | Torneio Global Portugal
 
-14 equipas, 14 histórias. A partir de hoje, um dossiê por dia no feed: o caminho jogo a jogo, os números e os momentos que marcaram cada equipa. 🔥
-
-Os dois finalistas já tiveram o caminho contado no Dossiê do Campeonato. Agora é a vez das outras 14.
+16 equipas, 16 histórias. A partir de hoje, um dossiê por dia no feed: o caminho jogo a jogo, os números e os momentos que marcaram cada equipa. 🔥
 
 Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para não perderes nenhum. 👇
 
-"Tudo tem o seu tempo determinado." (Eclesiastes 3:1)
+"Eu te louvarei, Senhor, de todo o meu coração; contarei todas as tuas maravilhas." (Salmos 9:1)
 
 🔗 globalproesports.com
 
@@ -149,13 +127,13 @@ Jogas no Lusonix Esports ou conheces quem jogue? Marca-o nos comentários! 👇
 
 0,5 golos sofridos por jogo: a melhor defesa do Torneio Global Portugal. 🧱
 
-Fez 9 pontos em 9 na fase de grupos, chegou às meias-finais e só caiu por 0×1, frente ao futuro campeão e no jogo do 3.º lugar. Terminou o Torneio Global Portugal em 4.º lugar.
+Chegou às meias-finais com 4 vitórias em 4 jogos e só perdeu por 0×1, frente ao futuro campeão e no jogo do 3.º lugar. Terminou o Torneio Global Portugal em 4.º lugar.
 
 Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
 
 Jogas no Tarolas Esports ou conheces quem jogue? Marca-o nos comentários! 👇
 
-"O Senhor é a minha rocha, a minha fortaleza." (Salmos 18:2)
+"O nome do Senhor é torre forte; o justo corre para ela e está seguro." (Provérbios 18:10)
 
 🔗 globalproesports.com
 
@@ -174,17 +152,15 @@ Jogas no Tarolas Esports ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 📂 DOSSIÊ DAS EQUIPAS | Vitoria eSports
 
-9 pontos em 9. O Vitoria eSports fez a fase de grupos perfeita. ✅
+Só uma equipa venceu o Vitoria eSports neste torneio: a que chegou à final. 💚
 
-Ganhou os três jogos do Grupo A e só caiu nos quartos de final, frente ao Lamego eSports, que viria a ser vice-campeão. Chegou aos quartos de final do Torneio Global Portugal.
+Passou a fase de grupos sem perder e só caiu nos quartos de final, frente ao Lamego eSports, futuro vice-campeão. Chegou aos quartos de final do Torneio Global Portugal.
 
 Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
 
 Jogas no Vitoria eSports ou conheces quem jogue? Marca-o nos comentários! 👇
 
-*Estatísticas individuais só dos jogos com relatório EA registado no site.
-
-"Corramos com perseverança a carreira que nos está proposta." (Hebreus 12:1)
+"Sede firmes e constantes, sempre abundantes na obra do Senhor." (1 Coríntios 15:58)
 
 🔗 globalproesports.com
 
@@ -242,7 +218,7 @@ Jogas no Crazy Dogss ou conheces quem jogue? Marca-o nos comentários! 👇
 
 *Estatísticas individuais só dos jogos com relatório EA registado no site.
 
-"Entrega o teu caminho ao Senhor; confia nele, e ele tudo fará." (Salmos 37:5)
+"Ainda que o teu princípio seja pequeno, o teu último estado aumentará grandemente." (Jó 8:7)
 
 🔗 globalproesports.com
 
@@ -296,7 +272,7 @@ Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
 
 Jogas no Canelas 2010 ou conheces quem jogue? Marca-o nos comentários! 👇
 
-"Sê forte e corajoso; não temas." (Josué 1:9)
+"Eu, diz o Senhor, serei para ela um muro de fogo em redor." (Zacarias 2:5)
 
 🔗 globalproesports.com
 
@@ -323,7 +299,7 @@ Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
 
 Jogas no Nova Elite FC ou conheces quem jogue? Marca-o nos comentários! 👇
 
-"Tudo o que fizerdes, fazei-o de todo o coração." (Colossenses 3:23)
+"Eis que farei uma coisa nova; agora sairá à luz." (Isaías 43:19)
 
 🔗 globalproesports.com
 
@@ -331,11 +307,71 @@ Jogas no Nova Elite FC ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 </details>
 
-### 09 · Tropa do 45
+### 09 · Viseu eSports
 
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Tropa_do_45.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Tropa_do_45/Legenda_Tropa_do_45.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports/Legenda_Viseu_eSports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Tropa_do_45/Tropa_do_45_1_video.mp4"><img src="Dossie_equipas/09_Tropa_do_45/Tropa_do_45_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Tropa_do_45/Tropa_do_45_2.jpg"><img src="Dossie_equipas/09_Tropa_do_45/Tropa_do_45_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Tropa_do_45/Tropa_do_45_3.jpg"><img src="Dossie_equipas/09_Tropa_do_45/Tropa_do_45_3.jpg" width="190"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports/Viseu_eSports_1_video.mp4"><img src="Dossie_equipas/09_Viseu_eSports/Viseu_eSports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports/Viseu_eSports_2.jpg"><img src="Dossie_equipas/09_Viseu_eSports/Viseu_eSports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports/Viseu_eSports_3.jpg"><img src="Dossie_equipas/09_Viseu_eSports/Viseu_eSports_3.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+📂 DOSSIÊ DAS EQUIPAS | Viseu eSports
+
+O campeão só ganhou ao Viseu eSports pela margem mínima. 💙
+
+Num Grupo C com o campeão e o vice-campeão, marcou 2 golos ao Lamego e perdeu só por 0×1 com o GD Chaves NL. Terminou o Grupo C em 4.º lugar.
+
+Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
+
+Jogas no Viseu eSports ou conheces quem jogue? Marca-o nos comentários! 👇
+
+"Esforçai-vos, e não desfaleçam as vossas mãos, porque a vossa obra tem uma recompensa." (2 Crónicas 15:7)
+
+🔗 globalproesports.com
+
+#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+### 10 · Carnide eSports
+
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports/Legenda_Carnide_eSports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports/Carnide_eSports_1_video.mp4"><img src="Dossie_equipas/10_Carnide_eSports/Carnide_eSports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports/Carnide_eSports_2.jpg"><img src="Dossie_equipas/10_Carnide_eSports/Carnide_eSports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports/Carnide_eSports_3.jpg"><img src="Dossie_equipas/10_Carnide_eSports/Carnide_eSports_3.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+📂 DOSSIÊ DAS EQUIPAS | Carnide eSports
+
+Os dois apurados do Grupo D só o venceram por 1×0. 🔥
+
+Somou 1 ponto no Grupo D e perdeu pela margem mínima com o Lusonix Esports e o Lusonix NG. Terminou o Grupo D em 4.º lugar.
+
+Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
+
+Jogas no Carnide eSports ou conheces quem jogue? Marca-o nos comentários! 👇
+
+"O meu socorro vem do Senhor." (Salmos 121:2)
+
+🔗 globalproesports.com
+
+#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+---
+
+## ⏸️ Em espera · não publicar ainda
+
+Tropa do 45, Os Nego Joga, BC Boys Esports e Dinastia Esp só jogaram a fase de grupos, e esses jogos já saíram nos dossiês de grupo de **02/12 (Grupo A)** e **03/12 (Grupo B)**. Voltam quando houver dados novos do site.
+
+### Tropa do 45
+
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Tropa_do_45.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Tropa_do_45/Legenda_Tropa_do_45.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_1_video.mp4"><img src="Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_2.jpg"><img src="Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_3.jpg"><img src="Dossie_equipas/Em_espera/Tropa_do_45/Tropa_do_45_3.jpg" width="190"></a>
 
 <details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
 
@@ -358,11 +394,11 @@ Jogas no Tropa do 45 ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 </details>
 
-### 10 · Os Nego Joga
+### Os Nego Joga
 
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Os_Nego_Joga.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Os_Nego_Joga/Legenda_Os_Nego_Joga.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Os_Nego_Joga.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Os_Nego_Joga/Legenda_Os_Nego_Joga.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_1_video.mp4"><img src="Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_2.jpg"><img src="Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_3.jpg"><img src="Dossie_equipas/10_Os_Nego_Joga/Os_Nego_Joga_3.jpg" width="190"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_1_video.mp4"><img src="Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_2.jpg"><img src="Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_3.jpg"><img src="Dossie_equipas/Em_espera/Os_Nego_Joga/Os_Nego_Joga_3.jpg" width="190"></a>
 
 <details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
 
@@ -387,65 +423,11 @@ Jogas no Os Nego Joga ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 </details>
 
-### 11 · Viseu eSports
+### BC Boys Esports
 
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/11_Viseu_eSports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/11_Viseu_eSports/Legenda_Viseu_eSports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/BC_Boys_Esports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/BC_Boys_Esports/Legenda_BC_Boys_Esports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/11_Viseu_eSports/Viseu_eSports_1_video.mp4"><img src="Dossie_equipas/11_Viseu_eSports/Viseu_eSports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/11_Viseu_eSports/Viseu_eSports_2.jpg"><img src="Dossie_equipas/11_Viseu_eSports/Viseu_eSports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/11_Viseu_eSports/Viseu_eSports_3.jpg"><img src="Dossie_equipas/11_Viseu_eSports/Viseu_eSports_3.jpg" width="190"></a>
-
-<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
-
-```
-📂 DOSSIÊ DAS EQUIPAS | Viseu eSports
-
-O campeão só ganhou ao Viseu eSports pela margem mínima. 💙
-
-Num Grupo C com o campeão e o vice-campeão, marcou 2 golos ao Lamego e perdeu só por 0×1 com o GD Chaves NL. Terminou o Grupo C em 4.º lugar.
-
-Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
-
-Jogas no Viseu eSports ou conheces quem jogue? Marca-o nos comentários! 👇
-
-"Esforçai-vos, e ele fortalecerá o vosso coração." (Salmos 31:24)
-
-🔗 globalproesports.com
-
-#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
-```
-</details>
-
-### 12 · Carnide eSports
-
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/12_Carnide_eSports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/12_Carnide_eSports/Legenda_Carnide_eSports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
-
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/12_Carnide_eSports/Carnide_eSports_1_video.mp4"><img src="Dossie_equipas/12_Carnide_eSports/Carnide_eSports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/12_Carnide_eSports/Carnide_eSports_2.jpg"><img src="Dossie_equipas/12_Carnide_eSports/Carnide_eSports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/12_Carnide_eSports/Carnide_eSports_3.jpg"><img src="Dossie_equipas/12_Carnide_eSports/Carnide_eSports_3.jpg" width="190"></a>
-
-<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
-
-```
-📂 DOSSIÊ DAS EQUIPAS | Carnide eSports
-
-Os dois apurados do Grupo D só o venceram por 1×0. 🔥
-
-Somou 1 ponto no Grupo D e perdeu pela margem mínima com o Lusonix Esports e o Lusonix NG. Terminou o Grupo D em 4.º lugar.
-
-Arrasta 👉 e vê o caminho jogo a jogo e os números da equipa.
-
-Jogas no Carnide eSports ou conheces quem jogue? Marca-o nos comentários! 👇
-
-"O meu socorro vem do Senhor." (Salmos 121:2)
-
-🔗 globalproesports.com
-
-#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
-```
-</details>
-
-### 13 · BC Boys Esports
-
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/13_BC_Boys_Esports.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/13_BC_Boys_Esports/Legenda_BC_Boys_Esports.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
-
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_1_video.mp4"><img src="Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_2.jpg"><img src="Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_3.jpg"><img src="Dossie_equipas/13_BC_Boys_Esports/BC_Boys_Esports_3.jpg" width="190"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_1_video.mp4"><img src="Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_2.jpg"><img src="Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_3.jpg"><img src="Dossie_equipas/Em_espera/BC_Boys_Esports/BC_Boys_Esports_3.jpg" width="190"></a>
 
 <details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
 
@@ -468,11 +450,11 @@ Jogas no BC Boys Esports ou conheces quem jogue? Marca-o nos comentários! 👇
 ```
 </details>
 
-### 14 · Dinastia Esp
+### Dinastia Esp
 
-**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/14_Dinastia_Esp.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/14_Dinastia_Esp/Legenda_Dinastia_Esp.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Dinastia_Esp.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Dinastia_Esp/Legenda_Dinastia_Esp.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_1_video.mp4"><img src="Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_2.jpg"><img src="Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_3.jpg"><img src="Dossie_equipas/14_Dinastia_Esp/Dinastia_Esp_3.jpg" width="190"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_1_video.mp4"><img src="Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_2.jpg"><img src="Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_3.jpg"><img src="Dossie_equipas/Em_espera/Dinastia_Esp/Dinastia_Esp_3.jpg" width="190"></a>
 
 <details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
 
@@ -496,6 +478,34 @@ Jogas no Dinastia Esp ou conheces quem jogue? Marca-o nos comentários! 👇
 </details>
 
 ---
+
+## ⛔ Não publicar (repete o que já saiu)
+
+### Zebras e coroação · repete o Dossiê do campeonato de 15/12
+
+**[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao.zip)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Legenda_Zebras_coroacao.txt)  ·  1.º item = vídeo (clica na capa para baixar o MP4)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_1_video.mp4"><img src="Zebras_coroacao/Zebras_coroacao_1_capa.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_2.jpg"><img src="Zebras_coroacao/Zebras_coroacao_2.jpg" width="190"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Zebras_coroacao/Zebras_coroacao_3.jpg"><img src="Zebras_coroacao/Zebras_coroacao_3.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+🦓 ZEBRAS E COROAÇÃO | Torneio Global Portugal
+
+Nas quartas, o Lamego eSports (14.º cabeça de chave) derrubou o 8.º e o Lusonix Esports (12.º) eliminou o 2.º, o Valedouro. E o GD Chaves NL? Goleou o Lusonix NG por 6×1, com 3 golos do xRafa_8! 🔥
+
+No fim, o pódio: 🥇 GD Chaves NL · 🥈 Lamego eSports · 🥉 Lusonix Esports · 4.º Tarolas Esports.
+
+Parabéns a todos os que fizeram desta edição uma história para recordar! 👏🏆
+
+"Combati o bom combate, terminei a corrida, guardei a fé." (2 Timóteo 4:7)
+
+🔗 globalproesports.com
+
+#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
 
 ---
 
@@ -537,17 +547,17 @@ Qual foi o momento que mais te marcou? Diz-nos nos comentários! 👇
 ### Carrossel dourado · O caminho até à taça
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Carrossel_dourado_Y.zip)**
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_1.png"><img src="../img/Y_1.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_2.png"><img src="../img/Y_2.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_3.png"><img src="../img/Y_3.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_4.png"><img src="../img/Y_4.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_5.png"><img src="../img/Y_5.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_6.png"><img src="../img/Y_6.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_7.png"><img src="../img/Y_7.png" width="150"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_1.png"><img src="../../img/Y_1.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_2.png"><img src="../../img/Y_2.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_3.png"><img src="../../img/Y_3.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_4.png"><img src="../../img/Y_4.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_5.png"><img src="../../img/Y_5.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_6.png"><img src="../../img/Y_6.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/Y_7.png"><img src="../../img/Y_7.png" width="150"></a>
 
 ### Carrossel · É hoje + dossiê das equipas
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Carrossel_dossie_DOS.zip)**
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_1.png"><img src="../img/DOS_1.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_2.png"><img src="../img/DOS_2.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_3.png"><img src="../img/DOS_3.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_4.png"><img src="../img/DOS_4.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_5.png"><img src="../img/DOS_5.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_6.png"><img src="../img/DOS_6.png" width="150"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_1.png"><img src="../../img/DOS_1.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_2.png"><img src="../../img/DOS_2.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_3.png"><img src="../../img/DOS_3.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_4.png"><img src="../../img/DOS_4.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_5.png"><img src="../../img/DOS_5.png" width="150"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/DOS_6.png"><img src="../../img/DOS_6.png" width="150"></a>
 
 ### Stories · Dossiê
 **[⬇️ Baixar tudo (ZIP)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Stories_dossie_SC.zip)**
 
-<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_1.png"><img src="../img/SC_1.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_2.png"><img src="../img/SC_2.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_3.png"><img src="../img/SC_3.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_4.png"><img src="../img/SC_4.png" width="110"></a>
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_1.png"><img src="../../img/SC_1.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_2.png"><img src="../../img/SC_2.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_3.png"><img src="../../img/SC_3.png" width="110"></a> <a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/img/SC_4.png"><img src="../../img/SC_4.png" width="110"></a>
 
 ## 🇵🇹 Portugal · Stories do dossiê (já publicados a 15/12)
 
