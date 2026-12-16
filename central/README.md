@@ -94,7 +94,7 @@ Segundo os dados de perfis portugueses, o Instagram rende mais entre as 20h e as
 | Dom 20/12 | 14:00 · 08 Nova Elite FC | | 20:30 · 09 Tropa do 45 |
 | Seg 21/12 | 12:00 · 10 Os Nego Joga | | 20:30 · 11 Viseu eSports |
 | Ter 22/12 | 12:00 · 12 Carnide eSports | | 20:30 · 13 BC Boys Esports |
-| Qua 23/12 | 12:00 · 14 Dinastia Esp | | |
+| Qua 23/12 | 12:00 · 14 Dinastia Esp | | 20:30 · Reels: a 2.ª edição está a chegar |
 
 Cada post leva também um Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
@@ -147,6 +147,31 @@ Os dois finalistas já tiveram o caminho contado no Dossiê do Campeonato. Agora
 Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para não perderes nenhum. 👇
 
 "Tudo tem o seu tempo determinado." (Eclesiastes 3:1)
+
+🔗 globalproesports.com
+
+#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+### Reels · A 2.ª edição está a chegar (vertical, 13 s, sem música)
+
+**[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Proxima_edicao.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Proxima_edicao.txt)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Proxima_edicao.mp4"><img src="portugal/Reels/Reels_Proxima_edicao_capa.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+🏆 QUEM SERÁ O PRÓXIMO CAMPEÃO?
+
+O GD Chaves NL já escreveu o nome na história do Torneio Global Portugal. A 2.ª edição está a chegar e a próxima taça pode ser tua. 👀
+
+Inscrições em breve em globalproesports.com. Ativa as notificações para seres dos primeiros a saber. 🔔
+
+Marca a tua equipa nos comentários! 👇
+
+"Os planos do diligente tendem à abundância." (Provérbios 21:5)
 
 🔗 globalproesports.com
 
