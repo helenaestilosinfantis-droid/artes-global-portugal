@@ -83,15 +83,18 @@ Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem mú
 
 ### Calendário proposto (hora de Portugal) · publicar pelo Meta Business Suite
 
-| Dia | 12:00 | 15:00 | 17:00 / 18:00 | 20:00 |
-| --- | --- | --- | --- | --- |
-| Qua 16/12 | Mata-mata: zebras e coroação | Reels teaser · Dossiê das equipas | 17:00 · 01 Lusonix Esports | 02 Tarolas Esports |
-| Qui 17/12 | 03 Vitoria eSports | | 18:00 · 04 Valedouro SC | |
-| Sex 18/12 | 05 Crazy Dogss | | 18:00 · 06 Lusonix NG | |
-| Sáb 19/12 | 07 Canelas 2010 | | 18:00 · 08 Nova Elite FC | |
-| Dom 20/12 | 09 Tropa do 45 | | 18:00 · 10 Os Nego Joga | |
-| Seg 21/12 | 11 Viseu eSports | | 18:00 · 12 Carnide eSports | |
-| Ter 22/12 | 13 BC Boys Esports | | 18:00 · 14 Dinastia Esp | |
+Segundo os dados de perfis portugueses, o Instagram rende mais entre as 20h e as 23h, e ao fim de semana às 14h.
+
+| Dia | Manhã/tarde | Fim de tarde | Noite |
+| --- | --- | --- | --- |
+| Qua 16/12 | 12:00 · Mata-mata: zebras e coroação | 17:00 · Reels teaser Dossiê das equipas | 20:30 · 01 Lusonix Esports |
+| Qui 17/12 | 12:00 · 02 Tarolas Esports | | 20:30 · 03 Vitoria eSports |
+| Sex 18/12 | 12:00 · 04 Valedouro SC | | 20:30 · 05 Crazy Dogss |
+| Sáb 19/12 | 14:00 · 06 Lusonix NG | | 20:30 · 07 Canelas 2010 |
+| Dom 20/12 | 14:00 · 08 Nova Elite FC | | 20:30 · 09 Tropa do 45 |
+| Seg 21/12 | 12:00 · 10 Os Nego Joga | | 20:30 · 11 Viseu eSports |
+| Ter 22/12 | 12:00 · 12 Carnide eSports | | 20:30 · 13 BC Boys Esports |
+| Qua 23/12 | 12:00 · 14 Dinastia Esp | | |
 
 Cada post leva também um Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
