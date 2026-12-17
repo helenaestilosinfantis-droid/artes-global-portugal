@@ -16,18 +16,18 @@ Um dossiê por dia, como diz o Reels. O Instagram em Portugal rende mais entre a
 
 | Dia | Hora | Post |
 | --- | --- | --- |
-| Qui 17/12 | 12:00 | Reels · Dossiê das equipas (16 equipas) |
-| Qui 17/12 | 20:30 | 01 Lusonix Esports |
-| Sex 18/12 | 20:30 | 02 Tarolas Esports |
-| Sáb 19/12 | 14:00 | 03 Vitoria eSports |
-| Dom 20/12 | 14:00 | 04 Valedouro SC |
-| Seg 21/12 | 20:30 | 05 Crazy Dogss |
-| Ter 22/12 | 20:30 | 06 Lusonix NG |
-| Qua 23/12 | 20:30 | 07 Canelas 2010 |
-| Sáb 26/12 | 14:00 | 08 Nova Elite FC |
-| Dom 27/12 | 14:00 | 09 Viseu eSports |
-| Seg 28/12 | 20:30 | 10 Carnide eSports |
-| Ter 29/12 | 20:30 | Reels · A 2.ª edição está a chegar |
+| Sex 18/12 | 12:00 | Reels · Dossiê das equipas (16 equipas) |
+| Sex 18/12 | 20:30 | 01 Lusonix Esports |
+| Sáb 19/12 | 14:00 | 02 Tarolas Esports |
+| Dom 20/12 | 14:00 | 03 Vitoria eSports |
+| Seg 21/12 | 20:30 | 04 Valedouro SC |
+| Ter 22/12 | 20:30 | 05 Crazy Dogss |
+| Qua 23/12 | 20:30 | 06 Lusonix NG |
+| Sáb 26/12 | 14:00 | 07 Canelas 2010 |
+| Dom 27/12 | 14:00 | 08 Nova Elite FC |
+| Seg 28/12 | 20:30 | 09 Viseu eSports |
+| Ter 29/12 | 20:30 | 10 Carnide eSports |
+| Qua 30/12 | 20:30 | Reels · A 2.ª edição está a chegar |
 
 24 e 25/12: pausa de Natal. Cada dossiê leva também o seu Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
