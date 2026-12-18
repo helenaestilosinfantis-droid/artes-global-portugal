@@ -63,7 +63,7 @@ Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para n�
 ```
 </details>
 
-### Reels · 12 equipas já pré-inscritas (vertical, 12,6 s, sem música)
+### Reels · 12 equipas já pré-inscritas (vertical, estilo cinético, sem música)
 
 **[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_12_equipas.txt)
 
@@ -86,7 +86,7 @@ A tua equipa está na lista? Marca-a nos comentários! 👇
 ```
 </details>
 
-### Reels · As 4 caras novas (vertical, 12,6 s, sem música)
+### Reels · As 4 caras novas (vertical, estilo cinético, sem música)
 
 **[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_4_novas.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_4_novas.txt)
 
@@ -109,7 +109,7 @@ Deixa a tua aposta nos comentários! 👇
 ```
 </details>
 
-### Reels · Quem regressa (vertical, 12,6 s, sem música)
+### Reels · Quem regressa (vertical, estilo cinético, sem música)
 
 **[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_quem_regressa.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_quem_regressa.txt)
 
