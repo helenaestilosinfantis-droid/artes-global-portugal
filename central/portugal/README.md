@@ -17,7 +17,7 @@ Um dossiê por dia, como diz o Reels. O Instagram em Portugal rende mais entre a
 | Dia | Hora | Post |
 | --- | --- | --- |
 | Sex 18/12 | 12:00 | Reels · Dossiê das equipas (16 equipas) |
-| Sex 18/12 | 20:30 | 01 Lusonix Esports |
+| Sex 18/12 | 10:00 | 01 Lusonix Esports (pedido do Eric) |
 | Sáb 19/12 | 14:00 | 02 Tarolas Esports |
 | Dom 20/12 | 14:00 | 03 Vitoria eSports |
 | Seg 21/12 | 20:30 | 04 Valedouro SC |
