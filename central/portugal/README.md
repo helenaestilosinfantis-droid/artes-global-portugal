@@ -27,7 +27,7 @@ Um dossiê por dia, como diz o Reels. O Instagram em Portugal rende mais entre a
 | Dom 27/12 | 14:00 | 08 Nova Elite FC |
 | Seg 28/12 | 20:30 | 09 Viseu eSports |
 | Ter 29/12 | 20:30 | 10 Carnide eSports |
-| Qua 30/12 | 20:30 | Reels · A 2.ª edição está a chegar |
+| Qua 30/12 | 20:30 | Reels · A 3.ª Season está a chegar (só com data confirmada) |
 
 24 e 25/12: pausa de Natal. Cada dossiê leva também o seu Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
@@ -60,7 +60,7 @@ Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para n�
 ```
 </details>
 
-### Reels · A 2.ª edição está a chegar (vertical, 13 s, sem música)
+### Reels · A 3.ª Season está a chegar (12 equipas pré-inscritas, sem data) (vertical, 13 s, sem música)
 
 **[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Proxima_edicao.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Proxima_edicao.txt)
 
@@ -69,11 +69,11 @@ Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para n�
 <details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
 
 ```
-🏆 QUEM SERÁ O PRÓXIMO CAMPEÃO?
+🏆 A 3.ª SEASON DA LIGA GLOBAL PORTUGAL ESTÁ A CHEGAR!
 
-O GD Chaves NL já escreveu o nome na história do Torneio Global Portugal. A 2.ª edição está a chegar e a próxima taça pode ser tua. 👀
+O GD Chaves NL já escreveu o nome na história. Agora é a vez de a próxima taça ter o teu nome. 👀
 
-Inscrições em breve em globalproesports.com. Ativa as notificações para seres dos primeiros a saber. 🔔
+12 equipas já estão pré-inscritas e faltam 4 vagas. Ativa as notificações para seres dos primeiros a saber. 🔔
 
 Marca a tua equipa nos comentários! 👇
 
@@ -81,7 +81,7 @@ Marca a tua equipa nos comentários! 👇
 
 🔗 globalproesports.com
 
-#TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+#LigaGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
 ```
 </details>
 
