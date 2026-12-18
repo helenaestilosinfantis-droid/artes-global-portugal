@@ -10,26 +10,29 @@ Os vídeos são entregues sem música: a música junta-se no Instagram na hora d
 
 Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem música)**, 2) e 3) artes. No Instagram, publicar como carrossel com o vídeo primeiro. A música junta-se no Instagram.
 
-### Calendário proposto (hora de Portugal) · publicar pelo Meta Business Suite
+### 📅 AGENDA (hora de Portugal) · publicar pelo Meta Business Suite
 
-Um dossiê por dia, como diz o Reels. O Instagram em Portugal rende mais entre as 20h e as 23h, e ao fim de semana às 14h.
+Nada abaixo foi publicado ainda. Os Reels da 3.ª Season (12 equipas, 4 caras novas, quem regressa e "a chegar") só saem depois de o Eric aprovar e confirmar a data de início. 24 e 25/12: pausa de Natal.
 
-| Dia | Hora | Post |
-| --- | --- | --- |
-| Sex 18/12 | 12:00 | Reels · Dossiê das equipas (16 equipas) |
-| Sex 18/12 | 10:00 | 01 Lusonix Esports (pedido do Eric) |
-| Sáb 19/12 | 14:00 | 02 Tarolas Esports |
-| Dom 20/12 | 14:00 | 03 Vitoria eSports |
-| Seg 21/12 | 20:30 | 04 Valedouro SC |
-| Ter 22/12 | 20:30 | 05 Crazy Dogss |
-| Qua 23/12 | 20:30 | 06 Lusonix NG |
-| Sáb 26/12 | 14:00 | 07 Canelas 2010 |
-| Dom 27/12 | 14:00 | 08 Nova Elite FC |
-| Seg 28/12 | 20:30 | 09 Viseu eSports |
-| Ter 29/12 | 20:30 | 10 Carnide eSports |
-| Qua 30/12 | 20:30 | Reels · A 3.ª Season está a chegar (só com data confirmada) |
+| Dia | Hora | Formato | Post | Ficheiros |
+| --- | --- | --- | --- | --- |
+| Sex 18/12 | 10:00 | **Carrossel** | 01 Lusonix Esports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/01_Lusonix_Esports.zip) |
+| Sex 18/12 | 12:00 | **Reels** | Dossiê das equipas (16 equipas) | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Dossie_das_equipas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Dossie_das_equipas.txt) |
+| Sáb 19/12 | 14:00 | **Carrossel** | 02 Tarolas Esports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/02_Tarolas_Esports.zip) |
+| Sáb 19/12 | 20:30 | **Reels** | 12 equipas já pré-inscritas | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_12_equipas.txt) |
+| Dom 20/12 | 14:00 | **Carrossel** | 03 Vitoria eSports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/03_Vitoria_eSports.zip) |
+| Seg 21/12 | 12:00 | **Reels** | As 4 caras novas | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_4_novas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_4_novas.txt) |
+| Seg 21/12 | 20:30 | **Carrossel** | 04 Valedouro SC | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/04_Valedouro_SC.zip) |
+| Ter 22/12 | 20:30 | **Carrossel** | 05 Crazy Dogss | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/05_Crazy_Dogss.zip) |
+| Qua 23/12 | 12:00 | **Reels** | Quem regressa | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_quem_regressa.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_quem_regressa.txt) |
+| Qua 23/12 | 20:30 | **Carrossel** | 06 Lusonix NG | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/06_Lusonix_NG.zip) |
+| Sáb 26/12 | 14:00 | **Carrossel** | 07 Canelas 2010 | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/07_Canelas_2010.zip) |
+| Dom 27/12 | 14:00 | **Carrossel** | 08 Nova Elite FC | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/08_Nova_Elite_FC.zip) |
+| Seg 28/12 | 20:30 | **Carrossel** | 09 Viseu eSports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/09_Viseu_eSports.zip) |
+| Ter 29/12 | 20:30 | **Carrossel** | 10 Carnide eSports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/10_Carnide_eSports.zip) |
+| Qua 30/12 | 12:00 | **Reels** | A 3.ª Season está a chegar (só com data confirmada) | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Proxima_edicao.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Proxima_edicao.txt) |
 
-24 e 25/12: pausa de Natal. Cada dossiê leva também o seu Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
+Cada carrossel leva o seu Story em vídeo ("Novo no feed") à mesma hora. A colaboração do Instagram com a equipa e a música juntam-se na hora de publicar.
 
 ### Stories em vídeo "Novo no feed" (um por post, 8 s, sem música)
 
@@ -57,6 +60,75 @@ Qual é a tua equipa? Diz-nos nos comentários e ativa as notificações para n�
 🔗 globalproesports.com
 
 #TorneioGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+### Reels · 12 equipas já pré-inscritas (vertical, 12,6 s, sem música)
+
+**[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_12_equipas.txt)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4"><img src="Reels/Reels_12_equipas_capa.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+👥 12 EQUIPAS JÁ PRÉ-INSCRITAS!
+
+A 3.ª Season da Liga Global Portugal já tem 12 equipas confirmadas, entre campeão, regressos e caras novas. Faltam 4 vagas para fechar as 16. 🔥
+
+A tua equipa está na lista? Marca-a nos comentários! 👇
+
+"Oh! Quão bom e quão suave é que os irmãos vivam em união." (Salmos 133:1)
+
+🔗 globalproesports.com
+
+#LigaGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+### Reels · As 4 caras novas (vertical, 12,6 s, sem música)
+
+**[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_4_novas.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_4_novas.txt)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_4_novas.mp4"><img src="Reels/Reels_4_novas_capa.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+🆕 4 CARAS NOVAS NA LIGA GLOBAL PORTUGAL!
+
+Virtus eSports, NoName Wolves, Açores eSports e Real do Sul Esports estreiam-se na 3.ª Season. Quem vai mais longe? 👀
+
+Deixa a tua aposta nos comentários! 👇
+
+"Eis que faço novas todas as coisas." (Apocalipse 21:5)
+
+🔗 globalproesports.com
+
+#LigaGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
+```
+</details>
+
+### Reels · Quem regressa (vertical, 12,6 s, sem música)
+
+**[⬇️ Baixar o vídeo (MP4)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_quem_regressa.mp4)**  ·  [Legenda (txt)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_quem_regressa.txt)
+
+<a href="https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_quem_regressa.mp4"><img src="Reels/Reels_quem_regressa_capa.jpg" width="190"></a>
+
+<details><summary><b>Legenda (PT-PT)</b>, clique para abrir e copiar</summary>
+
+```
+🔁 QUEM REGRESSA NA 3.ª SEASON?
+
+O GD Chaves NL defende a taça, e voltam também Tarolas, Lusonix Esports, Lusonix NG, Valedouro, Os Nego Joga, Canelas 2010 e Nova Elite FC. 🏆
+
+Quem vai ganhar? Deixa o teu palpite nos comentários! 👇
+
+"Confia ao Senhor as tuas obras, e os teus pensamentos serão estabelecidos." (Provérbios 16:3)
+
+🔗 globalproesports.com
+
+#LigaGlobalPortugal #GlobalProEsports #EAFC #ProClubs #FC27 #eSportsPortugal
 ```
 </details>
 
