@@ -4,7 +4,7 @@ Estilo: manifesto cinético (referência de ritmo: Nike e Adidas, "parecido, nã
 
 Regras dos planos de IA (Flow/Veo): 9:16, 8 s por plano, sem logos, camisolas, pessoas reais nem texto. O troféu NÃO se gera: entra sempre o troféu oficial do site, por cima do plano.
 
-Estado: versão cinética (só tipografia) já feita e na Central. Os planos de Flow abaixo ainda **não foram gerados**: o Flow não abre a partir daqui. Gerar no Flow e enviar os clips, e eu monto por baixo das letras.
+Estado: versão cinética com os logos das equipas já feita e na Central. As 4 equipas novas (Virtus, NoName Wolves, Açores, Real do Sul) ainda não estão no site, por isso levam um escudo provisório com "LOGO EM BREVE": trocar pelos logos reais antes de publicar. Os planos de Flow abaixo ainda **não foram gerados**: o Flow não abre a partir daqui. Gerar no Flow e enviar os clips, e eu monto por baixo das letras.
 
 ---
 
