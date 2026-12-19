@@ -12,16 +12,16 @@ Cada post tem 3 itens pela ordem: **1) vídeo animado da capa (MP4, 8 s, sem mú
 
 ### 📅 AGENDA (hora de Portugal) · publicar pelo Meta Business Suite
 
-Nada abaixo foi publicado ainda. Os Reels da 3.ª Season (12 equipas, 4 caras novas, quem regressa e "a chegar") só saem depois de o Eric aprovar e confirmar a data de início. 24 e 25/12: pausa de Natal.
+Nada abaixo foi publicado ainda. Os Reels da 3.ª Season (12 equipas, quem regressa e "a chegar") só saem depois de o Eric aprovar e confirmar a data de início. 24 e 25/12: pausa de Natal.
 
 | Dia | Hora | Formato | Post | Ficheiros |
 | --- | --- | --- | --- | --- |
 | Sex 18/12 | 10:00 | **Carrossel** | 01 Lusonix Esports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/01_Lusonix_Esports.zip) |
 | Sex 18/12 | 12:00 | **Reels** | Dossiê das equipas (16 equipas) | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Dossie_das_equipas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Dossie_das_equipas.txt) |
 | Sáb 19/12 | 14:00 | **Carrossel** | 02 Tarolas Esports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/02_Tarolas_Esports.zip) |
-| Sáb 19/12 | 20:30 | **Reels** | 12 equipas já pré-inscritas | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_12_equipas.txt) |
+| Sáb 19/12 | 20:30 | **Reels** ⭐ ABERTURA 3.ª Season (drone + 12 equipas + troféu, 33 s) | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_Abertura_3a_Season.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_Abertura_3a_Season.txt) |
+| _(versão antiga, substituída)_ | – | Reels 12 equipas | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_12_equipas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_12_equipas.txt) |
 | Dom 20/12 | 14:00 | **Carrossel** | 03 Vitoria eSports | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/03_Vitoria_eSports.zip) |
-| Seg 21/12 | 12:00 | **Reels** | As 4 caras novas | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_4_novas.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_4_novas.txt) |
 | Seg 21/12 | 20:30 | **Carrossel** | 04 Valedouro SC | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/04_Valedouro_SC.zip) |
 | Ter 22/12 | 20:30 | **Carrossel** | 05 Crazy Dogss | [⬇️ ZIP (vídeo + 2 artes + legenda)](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Dossie_equipas/05_Crazy_Dogss.zip) |
 | Qua 23/12 | 12:00 | **Reels** | Quem regressa | [⬇️ MP4](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Reels_quem_regressa.mp4) · [Legenda](https://github.com/helenaestilosinfantis-droid/artes-global-portugal/raw/main/central/portugal/Reels/Legenda_Reels_quem_regressa.txt) |
