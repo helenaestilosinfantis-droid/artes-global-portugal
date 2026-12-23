@@ -37,8 +37,24 @@ def finish(html):
     html = html.replace('Torneio Global<br>Portugal', 'Liga Global Portugal<br>3.ª Season').replace('lg/trofeu.png', 'lg/trofeu3.png')
     html = re.sub(r'<span><b style="color:[^"]*">(?:Fim|Arrasta →)</b> \d+/\d+</span>', '<span>3.ª Season</span>', html)
     return html
+THEMES = {
+ 'roxo':     dict(o=('26,8,64','30,8,72','14,4,36'), g=('217,70,239','255,59,92'), c=('60,22,120','26,8,64'), L=('#fff7e8','#ffeacb'), d='#2b0d52', a='#7c3aed', a2='#4c1d95', ar='124,58,237'),
+ 'vermelho': dict(o=('58,6,22','78,8,30','32,4,14'), g=('255,59,92','255,140,0'), c=('128,24,44','58,8,26'), L=('#fff2ee','#ffd9cf'), d='#4a0a1a', a='#dc2626', a2='#7f1d1d', ar='220,38,38'),
+ 'verde':    dict(o=('6,42,30','8,58,40','4,28,20'), g=('16,185,129','250,204,21'), c=('16,104,74','6,50,36'), L=('#f1fff8','#d3f5e5'), d='#053b2a', a='#059669', a2='#065f46', ar='5,150,105'),
+ 'azul':     dict(o=('8,26,70','10,38,98','4,16,48'), g=('47,107,255','56,189,248'), c=('30,72,156','10,32,86'), L=('#f1f7ff','#d4e6ff'), d='#0b2a63', a='#2563eb', a2='#1e3a8a', ar='37,99,235'),
+ 'dourado':  dict(o=('44,28,6','60,38,8','26,16,4'), g=('250,204,21','255,59,92'), c=('116,80,18','50,32,8'), L=('#fffbea','#fdeeb8'), d='#4a2d05', a='#b45309', a2='#78350f', ar='180,83,9'),
+ 'ciano':    dict(o=('4,42,54','6,58,72','3,28,38'), g=('20,184,166','217,70,239'), c=('14,100,120','5,48,62'), L=('#effcff','#cdf1f7'), d='#073a4a', a='#0891b2', a2='#155e75', ar='8,145,178'),
+}
+THEME = 'roxo'; BGOVR = None
 def W(inner, bg='A', light=False, ovl=None, posy='50%', back=''):
-    return finish(D.wrap(1, 1, inner, bg=bg, light=light, ovl=ovl, posy=posy, back=back))
+    t = THEMES[THEME]; o = t['o']
+    ovl = ovl or f'linear-gradient(180deg,rgba({o[0]},.45) 0%,rgba({o[1]},.78) 45%,rgba({o[2]},.95) 100%)'
+    h = finish(D.wrap(1, 1, inner, bg=BGOVR or bg, light=light, ovl=ovl, posy=posy, back=back))
+    h = h.replace('rgba(217,70,239,.30)', f'rgba({t["g"][0]},.30)').replace('rgba(255,59,92,.24)', f'rgba({t["g"][1]},.24)').replace('rgba(255,59,92,.25)', f'rgba({t["g"][1]},.25)')
+    h = h.replace('#fff7e8,#ffeacb', f'{t["L"][0]},{t["L"][1]}')
+    h = h.replace('#2b0d52', t['d']).replace('#7c3aed', t['a']).replace('#4c1d95', t['a2']).replace('124,58,237', t['ar'])
+    h = h.replace('<style>', f'<style>.card{{background:linear-gradient(160deg,rgba({t["c"][0]},.84),rgba({t["c"][1]},.92))!important}}', 1)
+    return h
 
 def trophy(cx, cy, h, rc='rgba(255,224,138,.30)'):
     w = int(h * 500 / 777); r = h * 0.8
