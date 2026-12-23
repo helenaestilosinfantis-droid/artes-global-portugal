@@ -31,3 +31,6 @@ Contagem decrescente → Grande Final → campeão em minutos → prémios indiv
 
 ## Medição (Metricool, de 7 em 7 dias)
 Taxa de saída aos 3 s (meta abaixo de 20%), saves, partilhas, comentários. O que falhar na semana sai da seguinte.
+
+## Bases prontas (atualização 23/12)
+Todas as artes-base e legendas-modelo, uma pasta por data, estão em `Lancamento_3a_Season/` (ver LEIA-ME.md lá dentro). Troféu oficial da 3.ª Season incluído.
