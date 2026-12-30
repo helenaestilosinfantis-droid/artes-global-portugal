@@ -88,7 +88,7 @@ def balanco():
              + txt('Campeão', 330, 802, 28, '#ffe08a', 600, ls='.3em') + txt('GD Chaves NL', 330, 845, 80, '#fff', 600))
     inner = (eb('Balanço 2026') + title('O ano da Global', 205, 150) + acc('Portugal em números', 345, 70) + tiles + champ
              + txt('2027 começa com a 3.ª Season', 62, 1030, 52, '#ffe08a', 956, 'center')
-             + txt('Inscreve a tua equipa em globalproesports.com', 62, 1110, 28, '#fff', 956, 'center', bs=False, up=False)
+             + txt('As 16 equipas da 3.ª Season já estão confirmadas', 62, 1110, 28, '#fff', 956, 'center', bs=False, up=False)
              + src())
     return W(inner, 'arena5')
 
@@ -269,8 +269,41 @@ def premiacao():
         rows += card(62, y, 640, 210, extra='border-color:#f2c14e' if i == 0 else '') + txt(f'{i+1}.º', 90, y + 28, 110, '#ffe08a', 130, 'center') \
             + txt(lab, 240, y + 30, 30, '#ffe08a', 440, ls='.2em') + txt(big, 240, y + 78, 92, '#fff', 440) + txt(sub, 240, y + 170, 26, '#fff', 440, bs=False, up=False, ls='0')
     inner = (eb('Prémios da 3.ª Season') + title('O que está em jogo', 195, 118) + rows + trophy(865, 640, 520)
-             + pill('Inscrição: XX € por equipa · globalproesports.com', 1090, 26) + src(False, 1170, 'Valores a confirmar com a organização antes de publicar.'))
+             + pill('globalproesports.com', 1090, 28) + src(False, 1170, 'Valores a confirmar com a organização antes de publicar.'))
     return W(inner, 'arena1')
+
+TEAMS16 = [('Valedouro SC','valedouro_c'),('Nego Joga','nego_c'),('Virtus eSports','virtus_c'),('Canelas 2010 eSports','canelas_c'),
+ ('NoName Wolves','noname_c'),('Açores eSports','acores_c'),('Nova Elite FC','nova_c'),('GD Chaves NL','chaves_c'),
+ ('Real do Sul Esports','realsul_c'),('Lusonix Esports','lusesp_c'),('Tarolas Esports','tarolas_c'),('Lusonix NG','lusng_c'),
+ ('Almada A.C','almada_c'),('Vitória FC','vitoria_c'),('Piazii',None),('Lamego Esports','lamego_c')]
+from PIL import Image as _Im
+def lgimg(f, x, y, bw, bh):
+    if not f: return slot(min(bw, bh), x + (bw - min(bw, bh)) // 2, y + (bh - min(bw, bh)) // 2)
+    p = f'{R}/lg/{f}.png'; w0, h0 = _Im.open(p).size; sc = min(bw / w0, bh / h0); w, h = int(w0 * sc), int(h0 * sc)
+    return f'<img class="abs lg" src="file://{p}" style="left:{x + (bw - w) // 2}px;top:{y + (bh - h) // 2}px;width:{w}px;height:{h}px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))">'
+def make_conf(n):
+    def f():
+        L = (n % 2 == 0); cells = ''
+        for i in range(4):
+            nm, fl = TEAMS16[(n - 1) * 4 + i]
+            x = 62 + (i % 2) * 486; y = 330 + (i // 2) * 400
+            cells += card(x, y, 470, 380, L) + lgimg(fl, x + 100, y + 30, 270, 200) \
+                + txt(nm, x, y + 270, D.fit(nm.upper(), 'BigShoulders-Bold.ttf', 440, 46, 28), '#2b0d52' if L else '#fff', 470, 'center') \
+                + txt('3.ª Season', x, y + 330, 22, '#7c3aed' if L else '#ffe08a', 470, 'center', ls='.3em')
+        inner = eb(f'Confirmados · {n * 4}/16', L) + title(f'Equipas confirmadas {n}/4', 195, 112, L) + cells + src(L, 1222, 'Collab com as 4 equipas · globalproesports.com')
+        return W(inner, ['arena2', 'arena5', 'arena1', 'arena4'][n - 1], light=L)
+    return f
+for _n in (1, 2, 3, 4): T[f'conf{_n}'] = make_conf(_n)
+
+@tpl('vagas_fechadas')
+def vagas_fechadas():
+    pips = ''.join('<div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#f2c14e,#ffe08a);border:2px solid #f2c14e"></div>' for i in range(16))
+    inner = (eb('Inscrições encerradas') + txt('Vagas', 62, 215, 120, '#fff', 956, 'center') + txt('fechadas', 62, 330, 150, '#ffe08a', 956, 'center')
+             + txt('16', 62, 500, 380, '#ffe08a', 956, 'center') + txt('equipas confirmadas', 62, 880, 70, '#fff', 956, 'center')
+             + f'<div class="abs" style="left:62px;right:62px;top:1010px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">{pips}</div>'
+             + txt('A 3.ª Season da Liga Global Portugal está completa', 62, 1110, 30, '#fff', 956, 'center', bs=False, up=False)
+             + pill('Quem vai levantar a taça?', 1160, 28))
+    return W(inner, 'arena2')
 
 if __name__ == '__main__':
     names = sys.argv[1:] or list(T)
