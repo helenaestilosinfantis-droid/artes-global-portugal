@@ -12,7 +12,7 @@ EXTRA = """
 @keyframes bk{0%,100%{transform:translateY(0) scale(1);opacity:.55}50%{transform:translateY(-140px) scale(1.15);opacity:1}}
 @keyframes hz{0%,100%{opacity:.35}50%{opacity:.8}}
 .bolt{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:30 70;animation:bolt 8s ease-in-out infinite}
-.rn{fill:none;stroke-linecap:round;stroke-dasharray:70 930;animation:runner 8s linear infinite}
+.rn{fill:none;stroke-linecap:round;animation:runner 4s linear infinite}
 .swp{position:absolute;top:-80px;left:0;width:340px;height:1520px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.17),rgba(255,255,255,0));mix-blend-mode:screen;animation:sweepx 8s ease-in-out infinite}
 .bkh{position:absolute;border-radius:50%;animation:bk 8s ease-in-out infinite;mix-blend-mode:screen}
 @keyframes enter{0%{opacity:0;transform:translateY(70px) scale(.9)}9%{opacity:1;transform:translateY(0) scale(1.02)}13%{transform:translateY(0) scale(1)}100%{opacity:1;transform:none}}
@@ -41,15 +41,12 @@ def fx(rng, theme):
     g = TP.THEMES[theme]['g'][1]
     col = f'rgb({g})'
     svg = '<svg class="abs" width="1080" height="1350" viewBox="0 0 1080 1350" style="left:0;top:0;overflow:visible">'
-    # luz a correr pela moldura
-    for off, dl in ((0, 0), (500, 0)):
-        svg += (f'<rect class="rn" x="22" y="22" width="1036" height="1306" rx="8" pathLength="1000" stroke="#fff6cf" stroke-width="5" '
-                f'style="stroke-dashoffset:{-off};animation-delay:0s;filter:drop-shadow(0 0 10px #ffd86b) drop-shadow(0 0 22px #ffb300)"/>')
-    # raios laterais que vão e voltam
-    for x0, dl in ((40, 0), (1040, -4)):
-        d = bolt_path(rng, x0)
-        svg += (f'<path class="bolt" d="{d}" pathLength="100" stroke="{col}" stroke-width="12" opacity=".55" style="animation-delay:{dl}s;filter:blur(7px)"/>'
-                f'<path class="bolt" d="{d}" pathLength="100" stroke="#ffffff" stroke-width="3.5" style="animation-delay:{dl}s;filter:drop-shadow(0 0 8px {col}) drop-shadow(0 0 18px {col})"/>')
+    # luz a correr pela moldura: cometas com rasto, duas voltas por ciclo
+    R='<rect class="rn%s" x="22" y="22" width="1036" height="1306" rx="8" pathLength="1000" fill="none" stroke="%s" stroke-width="%s" stroke-linecap="round" stroke-dasharray="%s" style="stroke-dashoffset:%s;%s"/>'
+    svg += ('<rect x="22" y="22" width="1036" height="1306" rx="8" fill="none" stroke="rgba(255,224,138,.35)" stroke-width="2" style="animation:hz 4s ease-in-out infinite;filter:drop-shadow(0 0 8px #ffd86b)"/>')
+    for off in (0, 500):
+        for stw, col2, dash, flt in ((16, col, '230 770', 'blur(9px)'), (9, '#ffd86b', '170 830', 'blur(3px)'), (5, '#ffffff', '70 930', 'drop-shadow(0 0 6px #fff) drop-shadow(0 0 16px #ffb300)')):
+            svg += R % ('', col2, stw, dash, -off, 'animation-delay:%ss;filter:%s' % (-off/250, flt))
     svg += '</svg>'
     sw = ('<div class="swp" style="animation-delay:0s"></div><div class="swp" style="animation-delay:-4s;width:220px;opacity:.7"></div>')
     bk = ''
