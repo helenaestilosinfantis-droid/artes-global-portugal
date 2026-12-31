@@ -57,7 +57,7 @@ def fx(rng, theme):
                f'background:radial-gradient(circle,rgba({c},.30),rgba({c},.10) 45%,rgba({c},0) 70%);animation-delay:{-rng.uniform(0, 8):.2f}s"></div>')
     return bk + sw + svg
 
-def mk_html(inner, theme, bg, seed, n):
+def mk_html(inner, theme, bg, seed, n, nofoot=False):
     TP.THEME = theme; TP.BGOVR = bg
     rng = random.Random(seed)
     back = D.beams(rng) + fx(rng, theme)
@@ -66,7 +66,7 @@ def mk_html(inner, theme, bg, seed, n):
     h = h.replace('class="shine"', 'class="sh0"').replace('class="abs floaty"', 'class="abs"').replace('shd floaty', 'shd').replace(' pin"', '"').replace(' ent"', '"')
     h = re.sub(r'<div class="tshine"[^>]*></div>', '', h)
     h = re.sub(r'<div class="sw"[^>]*></div>', '', h)
-    return foot(h, n)
+    return h if nofoot else foot(h, n)
 
 def cover():
     cells = ''
@@ -104,8 +104,22 @@ def closing():
     h = mk_html(inner, 'dourado', 'arena6', 5, 6)
     return h
 
+def novas():
+    cards = ''
+    for i, idx in enumerate((13, 14, 15)):
+        nm, fl = TEAMS[idx]; y = 450 + i * 262
+        fs = D.fit(nm.upper(), 'BigShoulders-Bold.ttf', 520, 70, 36)
+        cards += (f'<div class="abs ent" style="left:62px;top:{y}px;width:956px;height:244px;animation-delay:{0.15 + i * 0.25:.2f}s">'
+                  f'<div class="cd card" style="inset:0"><div class="gn" style="font-size:190px;top:20px">{idx+1:02d}</div><div class="sw" style="animation-delay:{i * 0.7:.1f}s"></div>'
+                  f'<div class="shd" style="left:26px;top:16px;width:250px;height:212px">{shield(fl, 240, 200, "rgba(255,224,138,.4)")}</div>'
+                  f'<div class="abs t" style="left:310px;right:150px;top:62px;font-size:{fs}px;line-height:1"><span class="shine">{nm}</span></div>'
+                  f'<div class="abs" style="left:310px;top:156px;font:700 26px BS;letter-spacing:.3em;color:#ffe08a">3.ª SEASON · {idx+1:02d}/16</div></div></div>')
+    inner = (TP.eb('Pré-inscrição · vagas fechadas') + TP.title('3 novas equipas', 195, 130)
+             + TP.acc('as 16 vagas estão preenchidas', 340, 66) + cards)
+    return mk_html(inner, 'verde', 'arena2', 21, 7, nofoot=True)
+
 JOBS = [('01_capa', cover), ('02_equipas_1a4', lambda: quad(1)), ('03_equipas_5a8', lambda: quad(2)), ('04_equipas_9a12', lambda: quad(3)),
-        ('05_equipas_13a16', lambda: quad(4)), ('06_final', closing)]
+        ('05_equipas_13a16', lambda: quad(4)), ('06_final', closing), ('07_novas_equipas', novas)]
 if __name__ == '__main__':
     sel = sys.argv[1:]
     for name, f in JOBS:
